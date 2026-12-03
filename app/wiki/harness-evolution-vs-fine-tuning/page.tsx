@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import { BrandCallout, WikiArticle, WikiTable } from "@/components/wiki";
 
-const articleUrl = "https://kaelux.dev/wiki/harness-evolution-vs-fine-tuning";
+const articleUrl = "https://kaelux.org/wiki/harness-evolution-vs-fine-tuning";
 const repositoryUrl = "https://github.com/Ker102/Harneloop";
 const caseStudyUrl = "https://www.kristoferjussmann.me/case-studies/vipermesh";
 

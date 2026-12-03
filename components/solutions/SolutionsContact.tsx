@@ -46,7 +46,7 @@ export default function SolutionsContact() {
     };
 
     const socials = [
-        { icon: FaEnvelope, href: "mailto:business@kaelux.dev", label: "Email" },
+        { icon: FaEnvelope, href: "mailto:business@kaelux.org", label: "Email" },
         { icon: FaLinkedin, href: "https://www.linkedin.com/company/kaelux-dev/", label: "LinkedIn" },
         { icon: FaGithub, href: "https://github.com/ker102", label: "GitHub" },
         { icon: FaTwitter, href: "https://x.com/ker102dev", label: "Twitter" },
@@ -99,7 +99,7 @@ export default function SolutionsContact() {
                                         Request sent
                                     </h3>
                                     <p className="text-gray-400 max-w-lg mx-auto">
-                                        Your inquiry has been sent to business@kaelux.dev. We&apos;ll get back to you within 24 hours.
+                                        Your inquiry has been sent to business@kaelux.org. We&apos;ll get back to you within 24 hours.
                                     </p>
                                 </div>
                             ) : (

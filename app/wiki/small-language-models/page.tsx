@@ -9,10 +9,10 @@ export const metadata: Metadata = {
         title: "SLMs vs. LLMs Comparison | Kaelux",
         description: "Cost and speed comparison between Small and Large Language Models.",
         type: "article",
-        url: "https://kaelux.dev/wiki/small-language-models",
+        url: "https://kaelux.org/wiki/small-language-models",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/small-language-models",
+        canonical: "https://kaelux.org/wiki/small-language-models",
     },
 };
 

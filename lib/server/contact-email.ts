@@ -38,7 +38,7 @@ export async function deliverContactEmail(
   options: { sender?: ContactEmailSender; idempotencyKey?: string } = {},
 ) {
   const payload = contactPayloadSchema.parse(rawPayload);
-  const to = process.env.CONTACT_TO_EMAIL ?? "business@kaelux.dev";
+  const to = process.env.CONTACT_TO_EMAIL ?? "business@kaelux.org";
   const from = process.env.CONTACT_FROM_EMAIL ?? `Kaelux <${to}>`;
   const body = payload.message || payload.details || "No additional details provided.";
 

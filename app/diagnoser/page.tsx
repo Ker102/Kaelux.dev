@@ -8,10 +8,10 @@ export const metadata: Metadata = {
         title: 'Kaelux Intake Agent | Kaelux',
         description: 'Route questions about Kaelux ventures, partnerships, build inquiries, and business automations.',
         type: 'website',
-        url: 'https://kaelux.dev/diagnoser',
+        url: 'https://kaelux.org/diagnoser',
     },
     alternates: {
-        canonical: 'https://kaelux.dev/diagnoser',
+        canonical: 'https://kaelux.org/diagnoser',
     },
 };
 

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://kaelux.dev";
+  const baseUrl = "https://kaelux.org";
   const now = new Date();
 
   return [

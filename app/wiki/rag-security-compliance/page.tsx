@@ -9,10 +9,10 @@ export const metadata: Metadata = {
         title: "RAG for Enterprise Privacy | Kaelux",
         description: "Enterprise-grade RAG architecture for compliant AI with data sovereignty.",
         type: "article",
-        url: "https://kaelux.dev/wiki/rag-security-compliance",
+        url: "https://kaelux.org/wiki/rag-security-compliance",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/rag-security-compliance",
+        canonical: "https://kaelux.org/wiki/rag-security-compliance",
     },
 };
 

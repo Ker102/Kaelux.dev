@@ -9,10 +9,10 @@ export const metadata: Metadata = {
         title: "AI Hallucination Prevention | Kaelux",
         description: "Defense-in-depth techniques for minimizing factual errors in AI agent outputs.",
         type: "article",
-        url: "https://kaelux.dev/wiki/ai-hallucination-prevention",
+        url: "https://kaelux.org/wiki/ai-hallucination-prevention",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/ai-hallucination-prevention",
+        canonical: "https://kaelux.org/wiki/ai-hallucination-prevention",
     },
 };
 

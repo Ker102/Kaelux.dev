@@ -107,8 +107,8 @@ Currently, your portfolio doesn't require any environment variables. If you add 
 ```env
 # For email service
 RESEND_API_KEY=re_xxxxxxxxx
-CONTACT_FROM_EMAIL="Kaelux <business@kaelux.dev>"
-CONTACT_TO_EMAIL=business@kaelux.dev
+CONTACT_FROM_EMAIL="Kaelux <business@kaelux.org>"
+CONTACT_TO_EMAIL=business@kaelux.org
 
 # Analytics (optional)
 NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX

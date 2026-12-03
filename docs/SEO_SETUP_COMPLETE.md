@@ -7,7 +7,7 @@
 - **Title:** "Kaelux | Developer Page"
 - **Description:** "Kaelux Projects, Official site for all projects built and hosted by Kaelux, Documentation and Contact."
 - **Keywords:** Added Kaelux-specific keywords
-- **URL:** https://kaelux.dev
+- **URL:** https://kaelux.org
 
 ### 2. ✅ Favicon & Icons Created
 
@@ -71,7 +71,7 @@ Added schema.org markup for:
    - Or manually trigger a rebuild in your DigitalOcean dashboard
 
 3. **Verify Changes:**
-   - Visit https://kaelux.dev
+   - Visit https://kaelux.org
    - Check browser tab for new logo
    - Share link on social media to see new preview
 
@@ -80,8 +80,8 @@ Added schema.org markup for:
 1. **Submit to Google Search Console:**
 
    - Go to https://search.google.com/search-console
-   - Add property: https://kaelux.dev
-   - Submit your sitemap: https://kaelux.dev/sitemap.xml
+   - Add property: https://kaelux.org
+   - Submit your sitemap: https://kaelux.org/sitemap.xml
 
 2. **Request Indexing:**
    - In Search Console, use "URL Inspection"

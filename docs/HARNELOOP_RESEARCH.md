@@ -23,7 +23,7 @@ For failures caused by context, tools, retrieval, feedback, validation, or envir
 
 Repository: `https://github.com/Ker102/Harneloop`
 
-Kaelux article: `https://kaelux.dev/wiki/harness-evolution-vs-fine-tuning`
+Kaelux article: `https://kaelux.org/wiki/harness-evolution-vs-fine-tuning`
 
 ## ViperMesh
 

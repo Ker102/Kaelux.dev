@@ -49,32 +49,32 @@ SOURCES = [
     },
     {
         "name": "Kaelux Homepage",
-        "url": "https://kaelux.dev/",
+        "url": "https://kaelux.org/",
         "type": "web",
     },
     {
         "name": "Kaelux About",
-        "url": "https://kaelux.dev/about",
+        "url": "https://kaelux.org/about",
         "type": "web",
     },
     {
         "name": "Kaelux Engagements",
-        "url": "https://kaelux.dev/pricing",
+        "url": "https://kaelux.org/pricing",
         "type": "web",
     },
     {
         "name": "Kaelux MedAI",
-        "url": "https://kaelux.dev/medai",
+        "url": "https://kaelux.org/medai",
         "type": "web",
     },
     {
         "name": "Business Automations",
-        "url": "https://kaelux.dev/openclaw",
+        "url": "https://kaelux.org/openclaw",
         "type": "web",
     },
     {
         "name": "Harneloop Harness Engineering",
-        "url": "https://kaelux.dev/wiki/harness-evolution-vs-fine-tuning",
+        "url": "https://kaelux.org/wiki/harness-evolution-vs-fine-tuning",
         "type": "web",
     },
     {

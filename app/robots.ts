@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/api/",
       },
     ],
-    sitemap: "https://kaelux.dev/sitemap.xml",
-    host: "https://kaelux.dev",
+    sitemap: "https://kaelux.org/sitemap.xml",
+    host: "https://kaelux.org",
   };
 }

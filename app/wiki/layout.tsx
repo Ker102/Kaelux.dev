@@ -16,10 +16,10 @@ export const metadata: Metadata = {
         title: "AI Engineering Wiki | Kaelux",
         description: "Technical knowledge base for AI engineering, LLM integration, and intelligent automation.",
         type: "website",
-        url: "https://kaelux.dev/wiki",
+        url: "https://kaelux.org/wiki",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki",
+        canonical: "https://kaelux.org/wiki",
     },
 };
 

@@ -62,12 +62,12 @@ Current source set:
 - `README.md`
 - `docs/KAELUX_INTAKE_AGENT.md`
 - `docs/HARNELOOP_RESEARCH.md`
-- `https://kaelux.dev/`
-- `https://kaelux.dev/about`
-- `https://kaelux.dev/pricing`
-- `https://kaelux.dev/medai`
-- `https://kaelux.dev/openclaw`
-- `https://kaelux.dev/wiki/harness-evolution-vs-fine-tuning`
+- `https://kaelux.org/`
+- `https://kaelux.org/about`
+- `https://kaelux.org/pricing`
+- `https://kaelux.org/medai`
+- `https://kaelux.org/openclaw`
+- `https://kaelux.org/wiki/harness-evolution-vs-fine-tuning`
 - `https://www.kristoferjussmann.me/case-studies/vipermesh`
 
 The local docs give the agent stable canonical facts even when the live site cannot be scraped during ingestion. Public pages add current visitor-facing copy.

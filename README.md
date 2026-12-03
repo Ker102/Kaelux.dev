@@ -10,7 +10,7 @@ Kaelux researches how AI systems reason, use tools, and operate inside real envi
 
 | Venture | Positioning |
 | --- | --- |
-| [MedAI](https://kaelux.dev/medai) | Medical-research AI infrastructure, secure tooling, DevSecOps, and MLOps. |
+| [MedAI](https://kaelux.org/medai) | Medical-research AI infrastructure, secure tooling, DevSecOps, and MLOps. |
 | [ViperMesh](https://github.com/Ker102/ViperMesh) | Unified AI studio for 3D professionals, informed by spatial-reasoning research and developed to reduce fragmented 3D software workflows. |
 | [Harneloop](/wiki/harness-evolution-vs-fine-tuning) | Open-source framework for evidence-gated agent harness evolution, first used while developing the ViperMesh Blender harness. |
 | [PromptTriage](https://github.com/Ker102/PromptTriage) | Prompt analysis, refinement, and generation system. |

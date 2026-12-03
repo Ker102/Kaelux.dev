@@ -25,10 +25,10 @@ export const metadata: Metadata = {
         title: "Business Automations | Kaelux",
         description: "Scoped business automations and AI-enabled internal workflows by Kaelux.",
         type: "website",
-        url: "https://kaelux.dev/openclaw",
+        url: "https://kaelux.org/openclaw",
     },
     alternates: {
-        canonical: "https://kaelux.dev/openclaw",
+        canonical: "https://kaelux.org/openclaw",
     },
 };
 

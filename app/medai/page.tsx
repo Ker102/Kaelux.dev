@@ -28,11 +28,11 @@ export const metadata: Metadata = {
         description:
             "Kaelux MedAI builds secure AI infrastructure and research tooling for retina, hearing, tinnitus, and medical imaging teams.",
         type: "website",
-        url: "https://kaelux.dev/medai",
+        url: "https://kaelux.org/medai",
         siteName: "Kaelux",
         images: [
             {
-                url: "https://kaelux.dev/kaelux-icon-v3.png",
+                url: "https://kaelux.org/kaelux-icon-v3.png",
                 width: 512,
                 height: 512,
                 alt: "Kaelux MedAI",
@@ -44,10 +44,10 @@ export const metadata: Metadata = {
         title: "Kaelux MedAI | AI Infrastructure and Tooling for Medical Research",
         description:
             "Medical research infrastructure, secure tooling, DevSecOps, and MLOps for retina and hearing-focused teams from Kaelux MedAI.",
-        images: ["https://kaelux.dev/kaelux-icon-v3.png"],
+        images: ["https://kaelux.org/kaelux-icon-v3.png"],
     },
     alternates: {
-        canonical: "https://kaelux.dev/medai",
+        canonical: "https://kaelux.org/medai",
     },
     robots: {
         index: true,
@@ -103,7 +103,7 @@ export default function MedAIPage() {
             "@context": "https://schema.org",
             "@type": "AboutPage",
             name: "Kaelux MedAI",
-            url: "https://kaelux.dev/medai",
+            url: "https://kaelux.org/medai",
             description:
                 "Official page for Kaelux MedAI, the medical-research engineering division of Kaelux.",
             datePublished: "2026-04-22",
@@ -111,11 +111,11 @@ export default function MedAIPage() {
             mainEntity: {
                 "@type": "Organization",
                 name: "Kaelux MedAI",
-                url: "https://kaelux.dev/medai",
+                url: "https://kaelux.org/medai",
                 parentOrganization: {
                     "@type": "Organization",
                     name: "Kaelux",
-                    url: "https://kaelux.dev",
+                    url: "https://kaelux.org",
                 },
                 description:
                     "Kaelux MedAI is a medical-research-focused engineering division that builds secure AI infrastructure, research tooling, DevSecOps, and MLOps systems for retina, hearing, tinnitus, and medical imaging teams.",
@@ -133,7 +133,7 @@ export default function MedAIPage() {
                     "Research Tooling",
                     "Medical AI Engineering",
                 ],
-                email: "business@kaelux.dev",
+                email: "business@kaelux.org",
             },
         },
         {
@@ -144,13 +144,13 @@ export default function MedAIPage() {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://kaelux.dev",
+                    item: "https://kaelux.org",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "MedAI",
-                    item: "https://kaelux.dev/medai",
+                    item: "https://kaelux.org/medai",
                 },
             ],
         },

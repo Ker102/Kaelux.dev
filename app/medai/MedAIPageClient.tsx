@@ -111,10 +111,10 @@ export default function MedAIPageClient() {
                                     <FaArrowRight className="text-xs" />
                                 </Link>
                                 <a
-                                    href="mailto:business@kaelux.dev"
+                                    href="mailto:business@kaelux.org"
                                     className="text-sm font-medium text-white/72 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
                                 >
-                                    business@kaelux.dev
+                                    business@kaelux.org
                                 </a>
                             </div>
                         </div>
@@ -299,10 +299,10 @@ export default function MedAIPageClient() {
                             ophthalmology, hearing, tinnitus, and rare disease-related technical problems.
                         </p>
                         <a
-                            href="mailto:business@kaelux.dev"
+                            href="mailto:business@kaelux.org"
                             className="inline-block text-base font-medium text-white/75 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white"
                         >
-                            business@kaelux.dev
+                            business@kaelux.org
                         </a>
                     </div>
 

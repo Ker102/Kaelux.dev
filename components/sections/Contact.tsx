@@ -13,8 +13,8 @@ const contactChannels = [
   {
     name: "Email",
     icon: SiGmail,
-    label: "business@kaelux.dev",
-    href: "mailto:business@kaelux.dev",
+    label: "business@kaelux.org",
+    href: "mailto:business@kaelux.org",
   },
   {
     name: "LinkedIn",
@@ -212,7 +212,7 @@ export default function Contact() {
               >
                 <h4 className="text-xl font-semibold text-white">Message sent</h4>
                 <p className="mt-3 text-sm leading-7 text-white/60">
-                  Your message has been sent to business@kaelux.dev. We&apos;ll get back to you within 24 hours.
+                  Your message has been sent to business@kaelux.org. We&apos;ll get back to you within 24 hours.
                 </p>
               </div>
             ) : (

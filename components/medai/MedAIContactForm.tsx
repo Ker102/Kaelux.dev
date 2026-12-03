@@ -76,7 +76,7 @@ export default function MedAIContactForm() {
                 <div className="space-y-3 py-10 text-center">
                     <h3 className="text-2xl font-semibold text-white">Collaboration request sent</h3>
                     <p className="mx-auto max-w-2xl text-base leading-7 text-gray-300">
-                        Your inquiry has been sent to business@kaelux.dev. We&apos;ll review it and reply
+                        Your inquiry has been sent to business@kaelux.org. We&apos;ll review it and reply
                         with the next step or a follow-up question.
                     </p>
                 </div>

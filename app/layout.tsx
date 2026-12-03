@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Kaelux" }],
   creator: "Kaelux",
   publisher: "Kaelux",
-  metadataBase: new URL('https://kaelux.dev'),
+  metadataBase: new URL('https://kaelux.org'),
   manifest: '/manifest.json',
   icons: {
     icon: [
@@ -36,11 +36,11 @@ export const metadata: Metadata = {
     title: "Kaelux | Research, Tools, and Collaboration",
     description: "A collaborative research and engineering lab building useful tools and solving real problems from Estonia.",
     type: "website",
-    url: "https://kaelux.dev",
+    url: "https://kaelux.org",
     siteName: "Kaelux",
     images: [
       {
-        url: "https://kaelux.dev/kaelux-icon-v3.png",
+        url: "https://kaelux.org/kaelux-icon-v3.png",
         width: 512,
         height: 512,
           alt: "Kaelux AI research lab",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Kaelux | Research, Tools, and Collaboration",
     description: "Research, practical engineering, open-source tools, and collaboration on real problems.",
-    images: ["https://kaelux.dev/kaelux-icon-v3.png"],
+    images: ["https://kaelux.org/kaelux-icon-v3.png"],
   },
   robots: {
     index: true,
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://kaelux.dev",
+    canonical: "https://kaelux.org",
   },
 };
 
@@ -77,7 +77,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const absoluteUrl = (href: string) =>
-    href.startsWith("http") ? href : `https://kaelux.dev${href}`;
+    href.startsWith("http") ? href : `https://kaelux.org${href}`;
 
   const jsonLd = [
     {
@@ -85,9 +85,9 @@ export default function RootLayout({
       "@type": "Organization",
       "name": "Kaelux",
       "alternateName": ["Kaelux.dev", "Kaelux Research Lab", "Kaelux Ventures"],
-      "url": "https://kaelux.dev",
-      "logo": "https://kaelux.dev/kaelux-icon-v3.png",
-      "image": "https://kaelux.dev/kaelux-icon-v3.png",
+      "url": "https://kaelux.org",
+      "logo": "https://kaelux.org/kaelux-icon-v3.png",
+      "image": "https://kaelux.org/kaelux-icon-v3.png",
       "description": "Kaelux is an Estonia-based collaborative lab solving real problems through research, open-source tools, practical products, and business automation.",
       "areaServed": "Worldwide",
       "knowsAbout": [
@@ -124,7 +124,7 @@ export default function RootLayout({
       "worksFor": {
         "@type": "Organization",
         "name": "Kaelux",
-        "url": "https://kaelux.dev"
+        "url": "https://kaelux.org"
       }
     },
     {
@@ -147,10 +147,10 @@ export default function RootLayout({
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Kaelux",
-      "url": "https://kaelux.dev",
+      "url": "https://kaelux.org",
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://kaelux.dev/wiki?q={search_term_string}",
+        "target": "https://kaelux.org/wiki?q={search_term_string}",
         "query-input": "required name=search_term_string"
       }
     }

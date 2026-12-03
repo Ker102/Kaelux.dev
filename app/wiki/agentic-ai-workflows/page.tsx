@@ -9,10 +9,10 @@ export const metadata: Metadata = {
         title: "Agentic AI vs. Standard Automation | Kaelux",
         description: "Business guide comparing autonomous AI workflows with rule-based RPA systems.",
         type: "article",
-        url: "https://kaelux.dev/wiki/agentic-ai-workflows",
+        url: "https://kaelux.org/wiki/agentic-ai-workflows",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/agentic-ai-workflows",
+        canonical: "https://kaelux.org/wiki/agentic-ai-workflows",
     },
 };
 

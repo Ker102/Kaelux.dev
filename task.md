@@ -2,7 +2,7 @@
 
 ## Objective
 
-Position `kaelux.dev` as the founder-led parent brand and research lab behind Kaelux open-source projects, product experiments, and ventures.
+Position `kaelux.org` as the founder-led parent brand and research lab behind Kaelux open-source projects, product experiments, and ventures.
 
 The site should communicate:
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
         follow: true,
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/openclaw-cloud-hosting",
+        canonical: "https://kaelux.org/wiki/openclaw-cloud-hosting",
     },
 };
 

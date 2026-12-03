@@ -47,7 +47,7 @@ export const coreVentures: Venture[] = [
         description:
             "An open-source framework that helps agents inspect their results, look back through their actions, diagnose mistakes, and test improvements to their tools and instructions.",
         audience: "First used to develop and measure the ViperMesh Blender harness; designed for coding, browser, visual, research, document, and custom application agents.",
-        href: "https://harneloop.kaelux.dev/",
+        href: "https://harneloop.kaelux.org/",
         linkLabel: "Explore Harneloop",
         isExternal: true,
         tags: ["Open source", "Agent evaluation", "Harness research"],
@@ -83,7 +83,7 @@ export const coreVentures: Venture[] = [
         category: "Coastal access and public-interest mapping",
         description: "An open-source map bringing coastal access claims, routes, sources, and community review together. Anyone can submit information without creating an account.",
         audience: "For coastal visitors, local communities, mappers, and researchers. Coverage grows through reviewed contributions; the map does not guarantee legal access.",
-        href: "https://opencoast.kaelux.dev/", linkLabel: "Explore the map", isExternal: true,
+        href: "https://opencoast.kaelux.org/", linkLabel: "Explore the map", isExternal: true,
         tags: ["Open source", "Community mapping", "Coastal access"],
     },
 ];

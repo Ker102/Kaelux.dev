@@ -9,10 +9,10 @@ export const metadata: Metadata = {
         title: "JSON for Legacy Integration | Kaelux",
         description: "Strategies for connecting AI systems to legacy infrastructure using structured outputs.",
         type: "article",
-        url: "https://kaelux.dev/wiki/structured-generation",
+        url: "https://kaelux.org/wiki/structured-generation",
     },
     alternates: {
-        canonical: "https://kaelux.dev/wiki/structured-generation",
+        canonical: "https://kaelux.org/wiki/structured-generation",
     },
 };
 

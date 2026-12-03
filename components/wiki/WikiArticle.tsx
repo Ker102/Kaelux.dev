@@ -35,21 +35,21 @@ export default function WikiArticle({
         "author": {
             "@type": "Organization",
             "name": "Kaelux",
-            "url": "https://kaelux.dev",
+            "url": "https://kaelux.org",
         },
         "publisher": {
             "@type": "Organization",
             "name": "Kaelux",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://kaelux.dev/logo.png",
+                "url": "https://kaelux.org/logo.png",
             },
         },
         "datePublished": publishedDate,
         "dateModified": modifiedDate,
         "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": `https://kaelux.dev/wiki/${slug}`,
+            "@id": `https://kaelux.org/wiki/${slug}`,
         },
         "keywords": keywords ?? [
             "AI engineering",

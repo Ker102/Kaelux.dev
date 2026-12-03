@@ -29,11 +29,11 @@ export const metadata: Metadata = {
         description:
             "Kaelux is an Estonia-based collaborative lab working on real problems through research, open-source tools, and practical engineering.",
         type: "website",
-        url: "https://kaelux.dev/about",
+        url: "https://kaelux.org/about",
         siteName: "Kaelux",
         images: [
             {
-                url: "https://kaelux.dev/kaelux-icon-v3.png",
+                url: "https://kaelux.org/kaelux-icon-v3.png",
                 width: 512,
                 height: 512,
                 alt: "Kaelux AI research lab logo",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         title: "About Kaelux | Research and Engineering Lab",
         description:
             "Research, open-source tools, practical products, and collaboration by Kaelux.",
-        images: ["https://kaelux.dev/kaelux-icon-v3.png"],
+        images: ["https://kaelux.org/kaelux-icon-v3.png"],
     },
     robots: {
         index: true,
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
         },
     },
     alternates: {
-        canonical: "https://kaelux.dev/about",
+        canonical: "https://kaelux.org/about",
     },
 };
 
@@ -104,7 +104,7 @@ export default function AboutPage() {
             "@context": "https://schema.org",
             "@type": "AboutPage",
             name: "About Kaelux",
-            url: "https://kaelux.dev/about",
+            url: "https://kaelux.org/about",
             description:
                 "About page for Kaelux, the AI and ML research lab founded by Kristofer Jussmann in Estonia.",
             mainEntity: {
@@ -115,8 +115,8 @@ export default function AboutPage() {
                     "Kaelux Research Lab",
                     "Kaelux Ventures",
                 ],
-                url: "https://kaelux.dev",
-                logo: "https://kaelux.dev/kaelux-icon-v3.png",
+                url: "https://kaelux.org",
+                logo: "https://kaelux.org/kaelux-icon-v3.png",
                 description:
                     "Kaelux is an Estonia-based collaborative research and engineering lab behind MedAI, ViperMesh, Harneloop, PromptTriage, Nullstate, and OpenCoast.",
                 areaServed: "Worldwide",
@@ -145,7 +145,7 @@ export default function AboutPage() {
                     "https://x.com/ker102dev",
                     "https://www.linkedin.com/company/kaelux-dev/",
                 ],
-                mainEntityOfPage: "https://kaelux.dev/about",
+                mainEntityOfPage: "https://kaelux.org/about",
             },
         },
         {
@@ -156,13 +156,13 @@ export default function AboutPage() {
                     "@type": "ListItem",
                     position: 1,
                     name: "Home",
-                    item: "https://kaelux.dev",
+                    item: "https://kaelux.org",
                 },
                 {
                     "@type": "ListItem",
                     position: 2,
                     name: "About",
-                    item: "https://kaelux.dev/about",
+                    item: "https://kaelux.org/about",
                 },
             ],
         },

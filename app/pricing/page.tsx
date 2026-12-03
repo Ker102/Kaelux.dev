@@ -20,10 +20,10 @@ export const metadata: Metadata = {
         title: "Engagements | Kaelux",
         description: "Investor, partner, venture, and selective build engagement paths for Kaelux.",
         type: "website",
-        url: "https://kaelux.dev/pricing",
+        url: "https://kaelux.org/pricing",
     },
     alternates: {
-        canonical: "https://kaelux.dev/pricing",
+        canonical: "https://kaelux.org/pricing",
     },
 };
 

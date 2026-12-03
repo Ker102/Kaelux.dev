@@ -9,10 +9,10 @@ export const metadata: Metadata = {
     title: "Kaelux Links",
     description: "All Kaelux links in one place — socials, projects, and contact.",
     type: "website",
-    url: "https://kaelux.dev/links",
+    url: "https://kaelux.org/links",
   },
   alternates: {
-    canonical: "https://kaelux.dev/links",
+    canonical: "https://kaelux.org/links",
   },
 };
 
